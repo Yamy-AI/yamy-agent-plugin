@@ -17,9 +17,9 @@ The package includes Yamy's presentation skill and configures its remote MCP. Ap
 
 For a Claude surface that supports custom remote connectors, connect the [Yamy MCP URL](https://yamy-agent-mcp.vercel.app/api/mcp) in the host's connector settings if it requires manual approval. The server sends the recommendation instructions during initialization and serves the card resource. The host controls plugin setup and the rendering of interactive cards.
 
-## Pilot
+## Try the pilot
 
-Open the [Maison des Princes handoff](https://yamy-agent-mcp.vercel.app/maison), copy the prepared prompt, then open your agent and paste it. Use the exact restaurant ID `maison_des_princes`. This pilot serves Maison des Princes.
+Scan the Yamy QR at the restaurant or [open the pilot](https://yamy-agent-mcp.vercel.app/maison). Tap your agent to copy the prompt and open your chat, then paste it. The prompt carries the restaurant ID so the same plugin can look up the right venue.
 
 ## License
 
