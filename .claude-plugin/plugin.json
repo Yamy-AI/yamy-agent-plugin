@@ -1,0 +1,9 @@
+{
+  "name": "yamy",
+  "version": "0.1.0",
+  "description": "Bring restaurant menus and interactive recommendations into your AI agent.",
+  "author": {"name": "Yamy AI"},
+  "homepage": "https://github.com/Yamy-AI/yamy-agent-plugin",
+  "repository": "https://github.com/Yamy-AI/yamy-agent-plugin",
+  "license": "MIT"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "yamy": {
+      "type": "http",
+      "url": "https://yamy-agent-mcp-teamyamy.vercel.app/api/mcp"
+    }
+  }
+}
