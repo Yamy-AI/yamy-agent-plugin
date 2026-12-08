@@ -1,0 +1,16 @@
+{
+  "name": "yamy",
+  "owner": {
+    "name": "Yamy AI"
+  },
+  "plugins": [
+    {
+      "name": "yamy",
+      "source": "./",
+      "description": "Yamy menu recommendations and interactive dining cards."
+    }
+  ],
+  "metadata": {
+    "description": "Yamy restaurant tools and interactive recommendations for AI agents."
+  }
+}
