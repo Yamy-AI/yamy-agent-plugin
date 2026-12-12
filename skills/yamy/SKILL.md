@@ -16,10 +16,16 @@ Use the existing Yamy connection. Check which tools and inputs it exposes. Never
 
 ## Show the menu immediately
 
-- If `find_dishes` provides a visual resource or the server offers `search_restaurants`, call `find_dishes` directly for a known ID. Show the returned photo cards immediately. The guest can tap a dish to inspect it or use the menu controls. Keep accompanying text brief. Use `render_recommendation` only to revisit specific returned IDs.
+- If `find_dishes` provides a visual resource or the server offers `search_restaurants`, call `find_dishes` directly for a known ID. Show the returned photo cards immediately. The guest can tap a dish to inspect it or use the menu controls. Keep accompanying text brief. Use `render_recommendation` for specific returned IDs when the diner wants to revisit dishes or price them together.
 - With the original four tools, call `get_restaurant` first, then `find_dishes`. Use `render_recommendation` with the chosen dish IDs and the same restrictions to show the visual card. If a standalone dessert card fails, keep the dessert results and their photos. Never add a main just to force the card to render.
 - Prefer an interactive menu in chat. When a host lacks card support, show returned photos with concise captions if it supports images. Be clear when a visual menu cannot be displayed. Never claim that a host-generated view is an installed Yamy card.
-- Use only prices and specials supported by the current result. Show numeric prices without currency symbols or crossed-out amounts. Pass a budget or drink preference only if the tool accepts it. Include tax and tip in an estimate only when both rates are known. Never infer an alcohol preference.
+- Use only prices and specials supported by the current result. Show numeric prices without currency symbols or crossed-out amounts. Pass a budget or drink preference only if the tool accepts it. Name each known charge and state which charges are missing. Never infer an alcohol preference.
+
+## Check a meal against a budget
+
+For the combined price of particular dishes, keep the same venue and restrictions. If `render_recommendation` offers `as_meal`, set it to true and pass each selected ID once. Include the supplied budget, tax rate and tip rate when supported. Use the resulting `meal_estimate`. A null estimate means a price is missing. Omit `as_meal` when comparing alternatives.
+
+On the original service, use the selected dishes’ resolved fixed prices. Verify each ID against the current menu and keep the photo view visible. Round tax and the chosen pre-tax tip separately on the subtotal. Never assume an unknown rate is zero or invent a price for a required choice. Flag a known overage, and only confirm that a total fits the budget when every price and both rates are known.
 
 ## Preserve the guest's choices
 
