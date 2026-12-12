@@ -42,6 +42,10 @@ codex plugin list
 
 Look for `yamy@yamy` in the installed list. Approve the read-only connection if prompted. Both clients use [the same marketplace](.claude-plugin/marketplace.json).
 
+## One installation
+
+Both manifests connect to the same Yamy service. You only need one installation. The skill checks the tools available in your session. The original service supports a known restaurant and a recommendation card. Where `search_restaurants` is available, the same plugin can compare locations and open visual menus directly. Availability varies by deployment and host.
+
 ## Try it
 
 Use a restaurant’s Yamy QR code or [open the example handoff](https://yamy-agent-mcp.vercel.app/maison). After connecting, try this in a new conversation.
