@@ -17,7 +17,7 @@ https://yamy-agent-mcp.vercel.app/api/mcp
 | ChatGPT | In an eligible workspace, use the [developer connection flow](https://developers.openai.com/plugins/deploy/connect-chatgpt) with the MCP URL. Workspace admins can also [import from GitHub](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github). |
 | Claude | In [Connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp), add a custom connector named Yamy using the MCP URL. |
 | Grok Bot | Under [Connect apps](https://docs.grok.com/grok-bot/computer-and-apps), add a custom connector named Yamy. Choose Remote HTTPS and enter the MCP URL. Use the remote connection for [inline cards](https://docs.grok.com/grok-bot/mcp). |
-| Meta Muse | Ask Muse to [create a custom connector](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/) for Yamy and provide the MCP URL. Confirm that Muse can use this protocol and display the card before relying on it. |
+| Meta Muse | In a fresh chat, provide the public MCP URL and the restaurant ID. Ask Muse to use only Yamy menu data and show photo cards. Direct access worked in one session. Muse generated the cards itself. Its [custom connector flow](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/) did not register this URL as a persistent connector in that test. |
 | Other MCP clients | Choose Streamable HTTP and paste the MCP URL. Interactive cards depend on the client. |
 
 These are setup paths. Store availability, workspace permissions and visual support vary by host.
