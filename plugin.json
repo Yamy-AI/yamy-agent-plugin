@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "yamy",
-  "version": "0.1.0",
-  "description": "Bring restaurant menus and interactive recommendations into your AI agent.",
+  "version": "0.2.1",
+  "description": "Connect your agent to Yamy’s read-only restaurant menu service.",
   "author": {
     "name": "Yamy AI"
   },
@@ -13,8 +13,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Yamy",
-        "shortDescription": "Restaurant recommendations",
-        "longDescription": "Ask about the menu at the restaurant you’re visiting. Yamy uses the venue from your QR code to recommend dishes, suggest pairings, and show your order in chat.",
+        "shortDescription": "Explore menus and choose a meal",
+        "longDescription": "Explore restaurant menus, photos and prices with Yamy.",
         "developerName": "Yamy AI",
         "category": "Other",
         "capabilities": [
@@ -22,7 +22,7 @@
         ],
         "websiteURL": "https://yamy.ai",
         "privacyPolicyURL": "https://yamy.ai/privacy",
-        "defaultPrompt": "Use Yamy to help me decide what to order at this restaurant."
+        "defaultPrompt": "Use Yamy to show the menu with photos and help me choose what to order."
       }
     }
   }
