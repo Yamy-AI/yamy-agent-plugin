@@ -7,7 +7,7 @@ Connect your agent to Yamy’s read-only restaurant menu service. Choose one ins
 In an agent that supports remote MCP servers, add **Yamy** with Streamable HTTP and no authentication.
 
 ```text
-https://yamy-agent-mcp.vercel.app/api/mcp
+https://mcp.yamy.ai/api/mcp
 ```
 
 [ChatGPT web setup](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) · [Claude setup](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
