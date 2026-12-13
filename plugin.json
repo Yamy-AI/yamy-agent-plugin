@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "yamy",
-  "version": "0.2.0",
-  "description": "Explore restaurant menus with photos and choose what to order in your AI agent.",
+  "version": "0.2.1",
+  "description": "Connect your agent to Yamy’s read-only restaurant menu service.",
   "author": {
     "name": "Yamy AI"
   },
@@ -14,7 +14,7 @@
       "interface": {
         "displayName": "Yamy",
         "shortDescription": "Explore menus and choose a meal",
-        "longDescription": "Open a restaurant’s visual menu in your agent. Compare dishes, see prices and ask for another course. Where discovery is enabled, compare restaurants in the same conversation.",
+        "longDescription": "Explore restaurant menus, photos and prices with Yamy.",
         "developerName": "Yamy AI",
         "category": "Other",
         "capabilities": [
