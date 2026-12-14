@@ -1,6 +1,8 @@
 # Yamy
 
-Use your agent to find a restaurant, see dishes with photos and prices, and decide what to order. You can start with a restaurant name or paste the menu link from a Yamy QR code.
+**Decide what to order faster with your AI agent.**
+
+Open the menu in your chat to compare dishes, see photos and prices, and ask what fits your budget. Start with the restaurant’s name or the link from its Yamy QR code.
 
 [On your phone](#on-your-phone) · [Choose your agent](#choose-your-agent) · [Try a menu](#try-a-menu) · [Get help](#support)
 
@@ -10,7 +12,7 @@ Use your agent to find a restaurant, see dishes with photos and prices, and deci
 
 > Use Yamy to show me the menu at Maison des Princes, 9 E 53rd St. I’d like something light. Show me photos and prices.
 
-Tap a dish for details. Go back and ask “What dessert goes with that?” in the same chat. If you see only text, check that Yamy is enabled in [Claude](#claude). [Claude supports interactive connectors on phones](https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude). We have verified the Yamy cards on Claude web so far.
+Tap a dish for details. Go back and ask “What dessert goes with that?” in the same chat. If you see only text, check that Yamy is enabled in [Claude](#claude). [Claude supports interactive connectors on phones](https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude). We’ve seen Yamy’s menu cards in Claude chats on a phone and on the web.
 
 **Using ChatGPT?** Yamy does not have a public directory listing yet. [OpenAI requires the web for custom MCP setup](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt). The [web test](#chatgpt) and desktop import do not establish mobile access. You don’t need to download a ZIP or install a command-line tool on your phone.
 
@@ -19,7 +21,7 @@ Tap a dish for details. Go back and ask “What dessert goes with that?” in th
 | Agent | How to connect | What to expect |
 | --- | --- | --- |
 | [ChatGPT](#chatgpt) | Custom MCP server on the web | Requires an eligible workspace and permission. No public Yamy listing yet. |
-| [Claude](#claude) | Custom web connector | Interactive dishes, dessert follow-up and full menu confirmed on Claude web. |
+| [Claude](#claude) | Custom web connector | In-chat menu cards on a phone and the web. Full menu and dessert follow-up confirmed on the web. |
 | [Grok Bot](#grok-bot) | Remote HTTPS connector on desktop | Experimental. Current visual menu support is unconfirmed. |
 | [Meta Muse](#meta-muse) | Ask Muse about a custom connector | Experimental. Direct MCP support is unconfirmed. |
 | [Instinct](#instinct) | No documented installation path | Unavailable for now. |
@@ -72,8 +74,12 @@ If the option is missing, check your workspace permissions. Business requires an
 
 ## Claude
 
+<img src="assets/yamy.png" alt="Yamy" width="48" height="48">
+
+If you already connected Yamy on the web, open [a new Claude chat](https://claude.ai/new) on the same account and [ask about a menu](#on-your-phone). For a first connection, add the remote server on the web. No ZIP or API key is needed.
+
 1. Open [Plugins](https://claude.ai/plugins) in Claude. Choose **Add** → **Add custom connector**. On a managed plan, an authorized administrator may need to add it in **Organization settings → Connectors** first.
-2. Paste the [server URL](#connection-settings) and select **Continue**. Claude may fill in **Yamy MCP**. Set the name to **Yamy** and check that **No sign-in** is detected.
+2. Paste `https://mcp.yamy.ai/api/mcp` and select **Continue**. Claude may fill in **Yamy MCP**. Set the name to **Yamy** and check that **No sign-in** is detected.
 3. Select **Add**. Once Claude shows **Connected**, start a new chat and [try a menu](#try-a-menu). Review each request. **Allow once** lets you try a lookup without granting ongoing permission.
 
 [Claude custom connector guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
