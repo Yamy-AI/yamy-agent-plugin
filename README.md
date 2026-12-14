@@ -52,9 +52,11 @@ In Claude web, tap the meal total to see the breakdown and how much of the budge
 3. Review the permissions and risk notice. If you agree, select **Create as a plugin** and complete setup.
 4. Install the resulting plugin. Start a new chat, type `@` and select **Yamy**. [Try a menu](#try-a-menu).
 
-If the option is missing, check your workspace permissions. Business requires an admin or owner. Enterprise and Edu can delegate access. A desktop-only plugin in your personal library may be absent from the web chat picker.
+If the option is missing, check your workspace permissions. Business requires an admin or owner. Enterprise and Edu can delegate access.
 
-[OpenAI connection guide](https://developers.openai.com/plugins/deploy/connect-chatgpt) · [Workspace requirements](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)
+**Already see Yamy marked Desktop only?** An [imported plugin](https://learn.chatgpt.com/docs/enterprise/plugin-management) can carry this label even when it uses a remote server. You can keep that installation for desktop chats. For web chats, use the custom MCP connection above. If you already have a web connection, refresh its tools before creating another one. A desktop-only installation cannot run on mobile.
+
+[OpenAI connection guide](https://developers.openai.com/plugins/deploy/connect-chatgpt) · [Workspace requirements](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) · [Plugin availability](https://learn.chatgpt.com/docs/plugins)
 
 ## Claude
 
