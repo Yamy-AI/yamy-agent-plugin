@@ -2,6 +2,8 @@
 
 Use your agent to find a restaurant, see dishes with photos and prices, and decide what to order. You can start with a restaurant name or paste the menu link from a Yamy QR code.
 
+[Choose your agent](#choose-your-agent) · [Try a menu](#try-a-menu) · [Get help](#support)
+
 ## Choose your agent
 
 | Agent | How to connect | What to expect |
@@ -110,5 +112,17 @@ claude plugin list
 ```
 
 </details>
+
+## Support
+
+**Yamy is missing from chat.** Follow the [setup for your agent](#choose-your-agent) in the workspace where you plan to chat. In ChatGPT, a plugin marked **Desktop only** won't appear in web chats. If you already have a web connection, refresh it and start a fresh chat.
+
+**You see text, missing photos or fewer tools.** [Check the connection](#check-the-connection) and [try the example menu](#try-a-menu). If the example works, a particular dish may lack a photo. An agent that only displays text can't show interactive cards.
+
+**The restaurant or price looks wrong.** Check the name and address before choosing a dish. Open the restaurant's own Yamy menu link if you have it. Some locations and specials may be unavailable. Confirm current prices with the restaurant. Yamy helps you decide and can't place an order or edit a menu.
+
+To disconnect, remove Yamy in your agent's plugin or connector settings. The public menu never needs a password.
+
+For help, email [support@yamy.ai](mailto:support@yamy.ai) with the public restaurant name and location, your agent and what went wrong. Leave out private chats, health details, saved preferences and credentials.
 
 [Privacy](https://yamy.ai/privacy) · [License](LICENSE)
