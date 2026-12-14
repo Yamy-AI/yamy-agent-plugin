@@ -23,6 +23,14 @@ https://mcp.yamy.ai/api/mcp
 
 Public menu access is read-only. You don't need a Yamy account, API key or local server. If your agent asks for credentials for this URL, stop and check the connection settings.
 
+## Check the connection
+
+Start a fresh chat with Yamy selected. Ask for a restaurant by name first, then [try its menu](#try-a-menu).
+
+- **Only four tools show up.** Check that your saved server URL matches the one above. Refresh the tool list if your agent offers that option, then start a new chat. Look for `search_restaurants` to confirm restaurant discovery is available.
+- **Five tools show up.** This is expected in Claude. The sixth action, `browse_menu`, runs when you select **Full menu** inside a dish card.
+- **You see text without dish cards.** Check that you connected the remote HTTPS server in a host that displays interactive MCP apps. A text reply alone cannot confirm the menu opened.
+
 ## Try a menu
 
 Select Yamy in a new chat. Start with a restaurant name, or paste the link from a Yamy QR code. Here’s a [menu you can try](https://yamy.ai/places/united%20states/ny/new%20york/maison_des_princes).
@@ -35,7 +43,7 @@ Choose a main from the photos, then ask in the same chat.
 
 Use a dish from the current menu if the selection has changed. The budget covers the main and one dessert together. The example uses a tax rate and tip you supply. You can also ask for a subtotal before tax and tip.
 
-In Claude web, tap the meal total to see the breakdown and how much of the budget remains. Select **Full menu** to explore other dishes. A text reply alone doesn’t confirm that the visual menu is working.
+In Claude web, tap the meal total to see the breakdown and how much of the budget remains. Select **Full menu** to explore other dishes.
 
 ## ChatGPT
 
@@ -60,7 +68,9 @@ If the option is missing, check your workspace permissions. Business requires an
 
 In the desktop app, open **Connect apps** → **Add a custom connector**. Name it **Yamy**, select **Remote HTTPS** and paste the [server URL](#connection-settings). Leave headers and OAuth fields empty. Choose **Add plugin**. Check that Yamy appears in the connected tools before you [try a menu](#try-a-menu).
 
-[Grok Bot setup](https://docs.grok.com/grok-bot/computer-and-apps) · [MCP support](https://docs.grok.com/grok-bot/mcp)
+Grok Bot supports interactive cards over a remote connection. A local command cannot display them. Custom connectors have no marketplace installation link, so add the URL directly. Opening a draft in Grok Bot does not install Yamy.
+
+[Draft links and installation limits](https://docs.grok.com/grok-bot/deep-links) · [Grok Bot setup](https://docs.grok.com/grok-bot/computer-and-apps) · [MCP support](https://docs.grok.com/grok-bot/mcp)
 
 ## Meta Muse
 
