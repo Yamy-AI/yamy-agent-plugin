@@ -10,7 +10,7 @@ Open the menu in your chat to compare dishes, see photos and prices, and ask wha
 
 **Already connected to Yamy in Claude?** On iPhone or Android, open the Claude app with that same account. Start a new chat and paste the link from the restaurant’s QR code, or ask by name.
 
-> Use Yamy to show me the menu at Maison des Princes, 9 E 53rd St. I’d like something light. Show me photos and prices.
+> Use Yamy to open the menu I just shared. I’d like something light. Show me photos and prices.
 
 Tap a dish for details. Go back and ask “What dessert goes with that?” in the same chat. If you see only text, check that Yamy is enabled in [Claude](#claude). [Claude supports interactive connectors on phones](https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude). We’ve seen Yamy’s menu cards in Claude chats on a phone and on the web.
 
@@ -47,15 +47,15 @@ Start a fresh chat with Yamy selected. Ask for a restaurant by name first, then 
 
 ## Try a menu
 
-Select Yamy in a new chat. Start with a restaurant name, or paste the link from a Yamy QR code. Here’s a [menu you can try](https://yamy.ai/places/united%20states/ny/new%20york/maison_des_princes).
+Select Yamy in a new chat. Paste the restaurant’s own menu link from its QR code, or give its name and neighborhood. If several locations match, confirm the address before looking at dishes.
 
-> Use Yamy to open https://yamy.ai/places/united%20states/ny/new%20york/maison_des_princes. Show a few light mains with photos and prices. No alcohol. Keep dinner within 36 including 8.875% tax and a 20% tip on the pre-tax price.
+> Show me a few light mains from this menu with photos and prices. No alcohol. Keep dinner within 40 including 8% tax and a 20% tip on the pre-tax price.
 
 Choose a main from the photos, then ask in the same chat.
 
-> I’ll take La Louisiane. Which desserts fit the same dinner budget? Show the photos and a combined meal estimate with your pick.
+> I’ll take the first main. Which desserts from this menu fit the same budget? Show me the photos and a combined meal estimate.
 
-Use a dish from the current menu if the selection has changed. The budget covers the main and one dessert together. The example uses a tax rate and tip you supply. You can also ask for a subtotal before tax and tip.
+The budget covers the main and one dessert together. Use your own tax and tip rates, or ask for a subtotal before tax and tip.
 
 In Claude web, tap the meal total to see the breakdown and how much of the budget remains. Select **Full menu** to explore other dishes.
 
