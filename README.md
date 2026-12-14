@@ -25,26 +25,28 @@ Public menu access is read-only. You don't need a Yamy account, API key or local
 
 ## Try a menu
 
-Select Yamy in a new chat. Try this with a real restaurant.
+Select Yamy in a new chat. Start with a restaurant name, or paste the link from a Yamy QR code. Here’s a [menu you can try](https://yamy.ai/places/united%20states/ny/new%20york/maison_des_princes).
 
-> Use Yamy to show me a few light dishes at Maison des Princes on 9 E 53rd St. Show photos and prices and keep the meal under 40 before tax and tip.
+> Use Yamy to open https://yamy.ai/places/united%20states/ny/new%20york/maison_des_princes. Show a few light mains with photos and prices. No alcohol. Keep dinner within 36 including 8.875% tax and a 20% tip on the pre-tax price.
 
-In the same chat, ask a follow-up.
+Choose a main from the photos, then ask in the same chat.
 
-> What dessert at the same restaurant goes with the first dish and fits the remaining budget? Show me the photos.
+> I’ll take La Louisiane. Which desserts fit the same dinner budget? Show the photos and a combined meal estimate with your pick.
 
-Look for a Yamy tool call, then check that the dishes and dessert belong to the same restaurant. Some agents can show interactive dish cards. A text reply alone doesn't confirm the visual menu is working.
+Use a dish from the current menu if the selection has changed. The budget covers the main and one dessert together. The example uses a tax rate and tip you supply. You can also ask for a subtotal before tax and tip.
+
+In Claude web, tap the meal total to see the breakdown and how much of the budget remains. Select **Full menu** to explore other dishes. A text reply alone doesn’t confirm that the visual menu is working.
 
 ## ChatGPT
 
 1. Open [Plugins](https://chatgpt.com/plugins) on the web in the intended workspace. Select **Add** → **Add custom MCP server**.
 2. Enter **Yamy**, choose **Server URL**, paste the [connection settings](#connection-settings) URL and select **No authentication**.
 3. Review the permissions and risk notice. If you agree, select **Create as a plugin** and complete setup.
-4. Start a new chat and select Yamy from **Plugins**. [Try a menu](#try-a-menu).
+4. Install the resulting plugin. Start a new chat, type `@` and select **Yamy**. [Try a menu](#try-a-menu).
 
 If the option is missing, check your workspace permissions. Business requires an admin or owner. Enterprise and Edu can delegate access. A desktop-only plugin in your personal library may be absent from the web chat picker.
 
-[OpenAI setup and workspace requirements](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)
+[OpenAI connection guide](https://developers.openai.com/plugins/deploy/connect-chatgpt) · [Workspace requirements](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)
 
 ## Claude
 
