@@ -7,7 +7,7 @@ Use your agent to find a restaurant, see dishes with photos and prices, and deci
 | Agent | How to connect | What to expect |
 | --- | --- | --- |
 | [ChatGPT](#chatgpt) | Custom MCP server on the web | Requires an eligible workspace and permission. No public Yamy listing yet. |
-| [Claude](#claude) | Custom web connector | Manual setup. Managed organizations may need an owner to add it. |
+| [Claude](#claude) | Custom web connector | Interactive dishes, dessert follow-up and full menu confirmed on Claude web. |
 | [Grok Bot](#grok-bot) | Remote HTTPS connector on desktop | Experimental. Current visual menu support is unconfirmed. |
 | [Meta Muse](#meta-muse) | Ask Muse about a custom connector | Experimental. Direct MCP support is unconfirmed. |
 | [Instinct](#instinct) | No documented installation path | Unavailable for now. |
@@ -27,7 +27,7 @@ Public menu access is read-only. You don't need a Yamy account, API key or local
 
 Select Yamy in a new chat. Try this with a real restaurant.
 
-> Use Yamy to show me a few light dishes at Maison des Princes in New York. Show photos and prices and keep the meal under 40 before tax and tip.
+> Use Yamy to show me a few light dishes at Maison des Princes on 9 E 53rd St. Show photos and prices and keep the meal under 40 before tax and tip.
 
 In the same chat, ask a follow-up.
 
@@ -48,9 +48,9 @@ If the option is missing, check your workspace permissions. Business requires an
 
 ## Claude
 
-1. Open [Connectors](https://claude.ai/customize/connectors) in Claude. Choose **Add** and the custom web connector option. On a managed plan, an authorized administrator may need to add it in **Organization settings → Connectors** first.
-2. Paste the [server URL](#connection-settings), continue and check that the name is **Yamy** and the sign-in method is **No sign-in**.
-3. Finish adding the connector. Enable Yamy in a new conversation and [try a menu](#try-a-menu).
+1. Open [Plugins](https://claude.ai/plugins) in Claude. Choose **Add** → **Add custom connector**. On a managed plan, an authorized administrator may need to add it in **Organization settings → Connectors** first.
+2. Paste the [server URL](#connection-settings) and select **Continue**. Claude may fill in **Yamy MCP**. Set the name to **Yamy** and check that **No sign-in** is detected.
+3. Select **Add**. Once Claude shows **Connected**, start a new chat and [try a menu](#try-a-menu). Review each request. **Allow once** lets you try a lookup without granting ongoing permission.
 
 [Claude custom connector guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
 
