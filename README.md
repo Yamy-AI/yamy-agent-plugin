@@ -2,7 +2,17 @@
 
 Use your agent to find a restaurant, see dishes with photos and prices, and decide what to order. You can start with a restaurant name or paste the menu link from a Yamy QR code.
 
-[Choose your agent](#choose-your-agent) · [Try a menu](#try-a-menu) · [Get help](#support)
+[On your phone](#on-your-phone) · [Choose your agent](#choose-your-agent) · [Try a menu](#try-a-menu) · [Get help](#support)
+
+## On your phone
+
+**Already connected to Yamy in Claude?** On iPhone or Android, open the Claude app with that same account. Start a new chat and paste the link from the restaurant’s QR code, or ask by name.
+
+> Use Yamy to show me the menu at Maison des Princes, 9 E 53rd St. I’d like something light. Show me photos and prices.
+
+Tap a dish for details. Go back and ask “What dessert goes with that?” in the same chat. If you see only text, check that Yamy is enabled in [Claude](#claude). [Claude supports interactive connectors on phones](https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude). We have verified the Yamy cards on Claude web so far.
+
+**Using ChatGPT?** Yamy does not have a public directory listing yet. [OpenAI requires the web for custom MCP setup](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt). The [web test](#chatgpt) and desktop import do not establish mobile access. You don’t need to download a ZIP or install a command-line tool on your phone.
 
 ## Choose your agent
 
