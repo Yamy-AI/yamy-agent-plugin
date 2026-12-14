@@ -1,18 +1,80 @@
 # Yamy
 
-Connect your agent to Yamy’s read-only restaurant menu service. Choose one installation method.
+Use your agent to find a restaurant, see dishes with photos and prices, and decide what to order. You can start with a restaurant name or paste the menu link from a Yamy QR code.
 
-## Remote MCP
+## Choose your agent
 
-In an agent that supports remote MCP servers, add **Yamy** with Streamable HTTP and no authentication.
+| Agent | How to connect | What to expect |
+| --- | --- | --- |
+| [ChatGPT](#chatgpt) | Custom MCP server on the web | Requires an eligible workspace and permission. No public Yamy listing yet. |
+| [Claude](#claude) | Custom web connector | Manual setup. Managed organizations may need an owner to add it. |
+| [Grok Bot](#grok-bot) | Remote HTTPS connector on desktop | Experimental. Current visual menu support is unconfirmed. |
+| [Meta Muse](#meta-muse) | Ask Muse about a custom connector | Experimental. Direct MCP support is unconfirmed. |
+| [Instinct](#instinct) | No documented installation path | Unavailable for now. |
+| [Codex](#codex) | Install from this GitHub repository | Yamy plugin 0.2.2. Start a new session after installation. |
+
+## Connection settings
+
+Use **Yamy** as the name, **Streamable HTTP** as the transport and **No authentication** for public menus. Copy this server URL, including the path.
 
 ```text
 https://mcp.yamy.ai/api/mcp
 ```
 
-[ChatGPT web setup](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) · [Claude setup](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
+Public menu access is read-only. You don't need a Yamy account, API key or local server. If your agent asks for credentials for this URL, stop and check the connection settings.
+
+## Try a menu
+
+Select Yamy in a new chat. Try this with a real restaurant.
+
+> Use Yamy to show me a few light dishes at Maison des Princes in New York. Show photos and prices and keep the meal under 40 before tax and tip.
+
+In the same chat, ask a follow-up.
+
+> What dessert at the same restaurant goes with the first dish and fits the remaining budget? Show me the photos.
+
+Look for a Yamy tool call, then check that the dishes and dessert belong to the same restaurant. Some agents can show interactive dish cards. A text reply alone doesn't confirm the visual menu is working.
+
+## ChatGPT
+
+1. Open [Plugins](https://chatgpt.com/plugins) on the web in the intended workspace. Select **Add** → **Add custom MCP server**.
+2. Enter **Yamy**, choose **Server URL**, paste the [connection settings](#connection-settings) URL and select **No authentication**.
+3. Review the permissions and risk notice. If you agree, select **Create as a plugin** and complete setup.
+4. Start a new chat and select Yamy from **Plugins**. [Try a menu](#try-a-menu).
+
+If the option is missing, check your workspace permissions. Business requires an admin or owner. Enterprise and Edu can delegate access. A desktop-only plugin in your personal library may be absent from the web chat picker.
+
+[OpenAI setup and workspace requirements](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)
+
+## Claude
+
+1. Open [Connectors](https://claude.ai/customize/connectors) in Claude. Choose **Add** and the custom web connector option. On a managed plan, an authorized administrator may need to add it in **Organization settings → Connectors** first.
+2. Paste the [server URL](#connection-settings), continue and check that the name is **Yamy** and the sign-in method is **No sign-in**.
+3. Finish adding the connector. Enable Yamy in a new conversation and [try a menu](#try-a-menu).
+
+[Claude custom connector guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
+
+## Grok Bot
+
+In the desktop app, open **Connect apps** → **Add a custom connector**. Name it **Yamy**, select **Remote HTTPS** and paste the [server URL](#connection-settings). Leave headers and OAuth fields empty. Choose **Add plugin**. Check that Yamy appears in the connected tools before you [try a menu](#try-a-menu).
+
+[Grok Bot setup](https://docs.grok.com/grok-bot/computer-and-apps) · [MCP support](https://docs.grok.com/grok-bot/mcp)
+
+## Meta Muse
+
+[Meta's connector guide](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/) describes asking Muse to create a connector. We haven't confirmed that Muse can save a direct Yamy connection. To check, ask in a fresh chat.
+
+> Can you connect directly to Yamy's read-only remote MCP server at https://mcp.yamy.ai/api/mcp using Streamable HTTP without authentication? Only add it if you support that connection directly. Don't create a wrapper, run code or request credentials.
+
+Check for Yamy in the connector list before you [try a menu](#try-a-menu). A single menu lookup doesn't establish a saved connection.
+
+## Instinct
+
+We haven't found a public [Instinct](https://instinct.com/) guide for adding external MCP servers or a Yamy listing. There is no supported installer to run. Use another agent from the [table](#choose-your-agent) for now.
 
 ## Codex
+
+Use the [Codex plugin CLI](https://developers.openai.com/codex/plugins) to install from this repository.
 
 ```sh
 codex plugin marketplace add https://github.com/Yamy-AI/yamy-agent-plugin.git
@@ -20,7 +82,12 @@ codex plugin add yamy@yamy
 codex plugin list
 ```
 
-## Claude Code
+Start a new session, confirm Yamy appears in the connected tools and [try a menu](#try-a-menu).
+
+<details>
+<summary>Claude Code CLI</summary>
+
+For the Claude chat app use the [Claude connector instructions](#claude) above. For Claude Code, run these commands.
 
 ```sh
 claude plugin marketplace add https://github.com/Yamy-AI/yamy-agent-plugin.git
@@ -28,6 +95,6 @@ claude plugin install yamy@yamy
 claude plugin list
 ```
 
-Start a new session and confirm that Yamy appears in the connected tools. No API key or local server is required.
+</details>
 
 [Privacy](https://yamy.ai/privacy) · [License](LICENSE)
