@@ -2,30 +2,32 @@
 
 **Decide what to order faster with your AI agent.**
 
-Open the menu in your chat to compare dishes, see photos and prices, and ask what fits your budget. Start with the restaurant’s name or the link from its Yamy QR code.
+Explore a restaurant’s menu in chat, see photos and prices, and ask what fits your budget. Start with the restaurant’s name or the link from its Yamy QR code.
 
 [On your phone](#on-your-phone) · [Choose your agent](#choose-your-agent) · [Try a menu](#try-a-menu) · [Get help](#support)
 
 ## On your phone
 
-**Already connected to Yamy in Claude?** On iPhone or Android, open the Claude app with that same account. Start a new chat and paste the link from the restaurant’s QR code, or ask by name.
+**Claude** · [Connect Yamy on the web](#claude). Open a new chat in the Claude app with the same account and enable Yamy.
 
-> Use Yamy to open the menu I just shared. I’d like something light. Show me photos and prices.
+**ChatGPT** · If **Yamy Dining** already shows **Connected** on your phone, tap **Try in chat**. Otherwise, check [web setup and workspace access](#chatgpt). The separate desktop import doesn’t enable phone access.
 
-Tap a dish for details. Go back and ask “What dessert goes with that?” in the same chat. If you see only text, check that Yamy is enabled in [Claude](#claude). [Claude supports interactive connectors on phones](https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude). We’ve seen Yamy’s menu cards in Claude chats on a phone and on the web.
+Share the restaurant’s Yamy menu link or give its name and street address. Try asking for lunch.
 
-**Using ChatGPT?** Yamy does not have a public directory listing yet. [OpenAI requires the web for custom MCP setup](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt). The [web test](#chatgpt) and desktop import do not establish mobile access. You don’t need to download a ZIP or install a command-line tool on your phone.
+> What would you recommend here? I’d like a savory main and dessert under 30 before tax and tip.
+
+If a location card appears, check the address before continuing. Look for the restaurant name, the Yamy mark and a menu control. Tap a dish for details. You still order with the restaurant.
 
 ## Choose your agent
 
 | Agent | How to connect | What to expect |
 | --- | --- | --- |
-| [ChatGPT](#chatgpt) | Custom MCP server on the web | Requires an eligible workspace and permission. No public Yamy listing yet. |
-| [Claude](#claude) | Custom web connector | In-chat menu cards on a phone and the web. Full menu and dessert follow-up confirmed on the web. |
-| [Grok Bot](#grok-bot) | Remote HTTPS connector on desktop | Experimental. Current visual menu support is unconfirmed. |
-| [Meta Muse](#meta-muse) | Ask Muse about a custom connector | Experimental. Direct MCP support is unconfirmed. |
-| [Instinct](#instinct) | No documented installation path | Unavailable for now. |
-| [Codex](#codex) | Install from this GitHub repository | Yamy plugin 0.2.2. Start a new session after installation. |
+| [Claude](#claude) | Custom connector on the web | Interactive menu tested on iPhone and web. |
+| [ChatGPT](#chatgpt) | Remote connection in an eligible workspace | Interactive meal and full menu tested on iPhone with a private connection. Public installation is unverified. |
+| [Meta Muse](#meta-muse) | Ask about a custom connector | Muse may use its own cards or text. |
+| [Instinct](#instinct) | Check for remote connector support | Experimental. A preview may open from Messages. |
+| [Grok Bot](#grok-bot) | Remote HTTPS connector on desktop | Experimental. Phone rendering is unconfirmed. |
+| [Codex](#codex) | Install from this GitHub repository | Separate desktop plugin. Start a new session after installation. |
 
 ## Connection settings
 
@@ -39,36 +41,56 @@ Public menu access is read-only. You don't need a Yamy account, API key or local
 
 ## Check the connection
 
-Start a fresh chat with Yamy selected. Ask for a restaurant by name first, then [try its menu](#try-a-menu).
+Start a fresh chat with Yamy selected and [ask about a meal](#try-a-menu). The number of actions in settings tells you what’s available. It doesn’t count requests.
 
-- **Only four tools show up.** Check that your saved server URL matches the one above. Refresh the tool list if your agent offers that option, then start a new chat. Look for `search_restaurants` to confirm restaurant discovery is available.
-- **Five tools show up.** This is expected in Claude. The sixth action, `browse_menu`, runs when you select **Full menu** inside a dish card.
+- **Dinner planning or dietary checks are missing.** Confirm the [server address](#connection-settings), refresh the tools in your existing connection and start a new chat. Older connections may show only four or five tools.
+- **Which tools should I see?** Yamy offers seven tools to your agent. Your app may show friendly names or group them. The eighth action, `browse_menu`, is available to the widget for menu browsing. Some apps list all eight in settings.
 - **You see text without dish cards.** Check that you connected the remote HTTPS server in a host that displays interactive MCP apps. A text reply alone cannot confirm the menu opened.
+
+| What you want to do | Tool |
+| --- | --- |
+| Find the restaurant you named | `search_restaurants` |
+| Confirm the branch and menu details | `get_restaurant` |
+| Get suggestions for your preferences | `find_dishes` |
+| Plan several courses together | `plan_dinner` |
+| Check what the menu says about a dietary need | `check_dish_fit` |
+| See specific dishes | `render_recommendation` |
+| Find another course to go with a dish | `next_course` |
 
 ## Try a menu
 
-Select Yamy in a new chat. Paste the restaurant’s own menu link from its QR code, or give its name and neighborhood. If several locations match, confirm the address before looking at dishes.
+Select Yamy in a new chat. Paste the restaurant’s Yamy menu link or give its name and full street address. If you see a location card, confirm the address there. If it is wrong, share the correct menu link instead.
 
-> Show me a few light mains from this menu with photos and prices. No alcohol. Keep dinner within 40 including 8% tax and a 20% tip on the pre-tax price.
+> Suggest a lighter main and a dessert from this menu. No alcohol. Keep the whole meal within 50 including 8% tax and a 20% tip on the pre-tax price.
 
-Choose a main from the photos, then ask in the same chat.
+Tap a dish to inspect it. Open **Expand menu** or **Full menu**, depending on your version. If you see **+**, tap it to save a possibility and **×** to remove it. A shortlist can include alternatives. Tell your agent which dishes go together when you want a total.
 
-> I’ll take the first main. Which desserts from this menu fit the same budget? Show me the photos and a combined meal estimate.
+To change dessert, name the main in the same chat and repeat any restrictions.
 
-The budget covers the main and one dessert together. Use your own tax and tip rates, or ask for a subtotal before tax and tip.
+> I’m keeping [main name]. Which dessert would fit the same budget with it? No alcohol.
 
-In Claude web, tap the meal total to see the breakdown and how much of the budget remains. Select **Full menu** to explore other dishes.
+Use your own rates or ask for a subtotal before tax and tip. Check the restaurant’s prices before ordering.
+
+## What you share
+
+Your agent can send Yamy the restaurant, search terms, dishes and preferences you provide, such as a budget, diet or allergy. The menu can share dishes you view or select with your agent. You can browse without sharing health details.
+
+A menu check can flag a listed conflict or missing information. It cannot confirm how the kitchen prepares a dish or prevent cross-contact. If you have an allergy, confirm ingredients and preparation with restaurant staff.
+
+[Menu help](https://mcp.yamy.ai/support) · [Privacy](https://yamy.ai/privacy)
 
 ## ChatGPT
 
 1. Open [Plugins](https://chatgpt.com/plugins) on the web in the intended workspace. Select **Add** → **Add custom MCP server**.
-2. Enter **Yamy**, choose **Server URL**, paste the [connection settings](#connection-settings) URL and select **No authentication**.
+2. Enter **Yamy Dining**, choose **Server URL**, paste the [connection settings](#connection-settings) URL and select **No authentication**.
 3. Review the permissions and risk notice. If you agree, select **Create as a plugin** and complete setup.
-4. Install the resulting plugin. Start a new chat, type `@` and select **Yamy**. [Try a menu](#try-a-menu).
+4. Install the resulting plugin. Start a new chat, type `@` and select **Yamy Dining**. [Try a menu](#try-a-menu).
 
 If the option is missing, check your workspace permissions. Business requires an admin or owner. Enterprise and Edu can delegate access.
 
-**Already see Yamy marked Desktop only?** An [imported plugin](https://learn.chatgpt.com/docs/enterprise/plugin-management) can carry this label even when it uses a remote server. You can keep that installation for desktop chats. For web chats, use the custom MCP connection above. If you already have a web connection, refresh its tools before creating another one. A desktop-only installation cannot run on mobile.
+**Connected on an iPhone?** In **Yamy Dining**, tap **Try in chat** if available and send the [lunch request](#on-your-phone). A **Restaurant location** card asks you to confirm the address. On the meal card, look for tappable dishes and a menu control. Photos in a separate chat reply may come from ChatGPT itself.
+
+**Already see Yamy marked Desktop only?** You can keep it for your desktop. On the web, check whether you already have a separate remote connection before adding one. Refresh its tools if needed. Reinstalling the desktop package does not enable mobile access.
 
 [OpenAI connection guide](https://developers.openai.com/plugins/deploy/connect-chatgpt) · [Workspace requirements](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) · [Plugin availability](https://learn.chatgpt.com/docs/plugins)
 
@@ -78,7 +100,7 @@ If the option is missing, check your workspace permissions. Business requires an
 
 If you already connected Yamy on the web, open [a new Claude chat](https://claude.ai/new) on the same account and [ask about a menu](#on-your-phone). For a first connection, add the remote server on the web. No ZIP or API key is needed.
 
-1. Open [Plugins](https://claude.ai/plugins) in Claude. Choose **Add** → **Add custom connector**. On a managed plan, an authorized administrator may need to add it in **Organization settings → Connectors** first.
+1. Open [Connectors](https://claude.ai/customize/connectors) in Claude. Choose **+ Add** → **Add custom connector**. On a managed plan, an authorized administrator may need to add it in **Organization settings → Connectors** first.
 2. Paste `https://mcp.yamy.ai/api/mcp` and select **Continue**. Claude may fill in **Yamy MCP**. Set the name to **Yamy** and check that **No sign-in** is detected.
 3. Select **Add**. Once Claude shows **Connected**, start a new chat and [try a menu](#try-a-menu). Review each request. **Allow once** lets you try a lookup without granting ongoing permission.
 
@@ -94,15 +116,19 @@ Grok Bot supports interactive cards over a remote connection. A local command ca
 
 ## Meta Muse
 
-[Meta's connector guide](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/) describes asking Muse to create a connector. We haven't confirmed that Muse can save a direct Yamy connection. To check, ask in a fresh chat.
+[Meta's connector guide](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/) describes asking Muse to create a connector. Availability varies by account. To check, ask in a fresh chat.
 
 > Can you connect directly to Yamy's read-only remote MCP server at https://mcp.yamy.ai/api/mcp using Streamable HTTP without authentication? Only add it if you support that connection directly. Don't create a wrapper, run code or request credentials.
 
-Check for Yamy in the connector list before you [try a menu](#try-a-menu). A single menu lookup doesn't establish a saved connection.
+Check **Settings → Connectors** for Yamy, then [try a menu](#try-a-menu) in a new conversation. Muse controls how it displays suggestions.
 
 ## Instinct
 
-We haven't found a public [Instinct](https://instinct.com/) guide for adding external MCP servers or a Yamy listing. There is no supported installer to run. Use another agent from the [table](#choose-your-agent) for now.
+If [Instinct](https://instinct.com/) offers a remote connector, use the [connection settings](#connection-settings) and review its permissions. You can ask in Messages.
+
+> Can you connect to Yamy at https://mcp.yamy.ai/api/mcp using Streamable HTTP without sign-in? If you can’t connect directly, let me know.
+
+A preview link doesn’t confirm a saved connection. Check the restaurant and menu prices before relying on a preview.
 
 ## Codex
 
@@ -133,7 +159,7 @@ claude plugin list
 
 **Yamy is missing from chat.** Follow the [setup for your agent](#choose-your-agent) in the workspace where you plan to chat. In ChatGPT, a plugin marked **Desktop only** won't appear in web chats. If you already have a web connection, refresh it and start a fresh chat.
 
-**You see text, missing photos or fewer tools.** [Check the connection](#check-the-connection) and [try the example menu](#try-a-menu). If the example works, a particular dish may lack a photo. An agent that only displays text can't show interactive cards.
+**You see text, missing photos or fewer tools.** [Check the connection](#check-the-connection) and [try the sample request](#try-a-menu). A particular dish may lack a photo. Check the dish detail in the actual menu. An agent that only displays text can't show interactive cards.
 
 **The restaurant or price looks wrong.** Check the name and address before choosing a dish. Open the restaurant's own Yamy menu link if you have it. Some locations and specials may be unavailable. Confirm current prices with the restaurant. Yamy helps you decide and can't place an order or edit a menu.
 
