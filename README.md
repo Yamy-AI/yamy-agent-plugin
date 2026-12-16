@@ -34,7 +34,7 @@ If a location card appears, check the address before continuing. Look for the re
 Use **Yamy** as the name, **Streamable HTTP** as the transport and **No authentication** for public menus. Copy this server URL, including the path.
 
 ```text
-https://mcp.yamy.ai/api/mcp
+https://mcp.yamy.ai/guest
 ```
 
 Public menu access is read-only. You don't need a Yamy account, API key or local server. If your agent asks for credentials for this URL, stop and check the connection settings.
@@ -101,7 +101,7 @@ If the option is missing, check your workspace permissions. Business requires an
 If you already connected Yamy on the web, open [a new Claude chat](https://claude.ai/new) on the same account and [ask about a menu](#on-your-phone). For a first connection, add the remote server on the web. No ZIP or API key is needed.
 
 1. Open [Connectors](https://claude.ai/customize/connectors) in Claude. Choose **+ Add** → **Add custom connector**. On a managed plan, an authorized administrator may need to add it in **Organization settings → Connectors** first.
-2. Paste `https://mcp.yamy.ai/api/mcp` and select **Continue**. Claude may fill in **Yamy MCP**. Set the name to **Yamy** and check that **No sign-in** is detected.
+2. Paste `https://mcp.yamy.ai/guest` and select **Continue**. Claude may fill in **Yamy MCP**. Set the name to **Yamy** and check that **No sign-in** is detected.
 3. Select **Add**. Once Claude shows **Connected**, start a new chat and [try a menu](#try-a-menu). Review each request. **Allow once** lets you try a lookup without granting ongoing permission.
 
 [Claude custom connector guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
@@ -118,7 +118,7 @@ Grok Bot supports interactive cards over a remote connection. A local command ca
 
 [Meta's connector guide](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/) describes asking Muse to create a connector. Availability varies by account. To check, ask in a fresh chat.
 
-> Can you connect directly to Yamy's read-only remote MCP server at https://mcp.yamy.ai/api/mcp using Streamable HTTP without authentication? Only add it if you support that connection directly. Don't create a wrapper, run code or request credentials.
+> Can you connect directly to Yamy's read-only remote MCP server at https://mcp.yamy.ai/guest using Streamable HTTP without authentication? Only add it if you support that connection directly. Don't create a wrapper, run code or request credentials.
 
 Check **Settings → Connectors** for Yamy, then [try a menu](#try-a-menu) in a new conversation. Muse controls how it displays suggestions.
 
@@ -126,7 +126,7 @@ Check **Settings → Connectors** for Yamy, then [try a menu](#try-a-menu) in a 
 
 If [Instinct](https://instinct.com/) offers a remote connector, use the [connection settings](#connection-settings) and review its permissions. You can ask in Messages.
 
-> Can you connect to Yamy at https://mcp.yamy.ai/api/mcp using Streamable HTTP without sign-in? If you can’t connect directly, let me know.
+> Can you connect to Yamy at https://mcp.yamy.ai/guest using Streamable HTTP without sign-in? If you can’t connect directly, let me know.
 
 A preview link doesn’t confirm a saved connection. Check the restaurant and menu prices before relying on a preview.
 
