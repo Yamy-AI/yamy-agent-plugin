@@ -3,7 +3,7 @@
   "mcpServers": {
     "yamy": {
       "type": "streamable-http",
-      "url": "https://mcp.yamy.ai/api/mcp",
+      "url": "https://mcp.yamy.ai/guest",
       "extensions": {
         "com.openai": {
           "auth": {

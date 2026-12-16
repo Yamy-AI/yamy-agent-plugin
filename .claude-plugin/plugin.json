@@ -1,6 +1,6 @@
 {
   "name": "yamy",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Connect your agent to Yamy’s read-only restaurant menu service.",
   "author": {
     "name": "Yamy AI"
