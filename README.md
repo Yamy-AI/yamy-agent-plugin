@@ -37,7 +37,13 @@ Use **Yamy** as the name, **Streamable HTTP** as the transport and **No authenti
 https://mcp.yamy.ai/guest
 ```
 
-Public menu access is read-only. You don't need a Yamy account, API key or local server. If your agent asks for credentials for this URL, stop and check the connection settings.
+Public menu access is read-only. You don't need a Yamy account, API key or local server. If your agent asks for credentials for this URL, stop and check the connection settings. A direct connector supplies the menu tools.
+
+## Dining skills
+
+The OpenAI and Claude plugin packages include the same three workflows. Choose dishes from one menu, plan a meal or check what the menu says about a dietary concern. To use the bundled files, install or update the plugin in a host that supports skills and start a new chat. Check the plugin's skill list for `choose-what-to-order`, `plan-my-meal` and `check-dietary-fit`.
+
+Pasting the guest URL alone does not install these files. A compatible host can also discover skills from the service when offered. If both sources are available, use one copy per task. Keep the existing connection and refresh its tools before adding another. The host decides which skills to load and whether to show a widget.
 
 ## Check the connection
 
@@ -65,7 +71,7 @@ Select Yamy in a new chat. Paste the restaurant’s Yamy menu link or give its n
 
 Tap a dish to inspect it. Open **Expand menu** or **Full menu**, depending on your version. If you see **+**, tap it to save a possibility and **×** to remove it. A shortlist can include alternatives. Tell your agent which dishes go together when you want a total.
 
-To change dessert, name the main in the same chat and repeat any restrictions.
+To change dessert, name the main in the same chat. Mention any changes to your restrictions.
 
 > I’m keeping [main name]. Which dessert would fit the same budget with it? No alcohol.
 
@@ -140,7 +146,7 @@ codex plugin add yamy@yamy
 codex plugin list
 ```
 
-Start a new session, confirm Yamy appears in the connected tools and [try a menu](#try-a-menu).
+Start a new session, confirm Yamy appears in the connected tools and [try a menu](#try-a-menu). This package includes three dining skills: `choose-what-to-order`, `plan-my-meal`, and `check-dietary-fit`. Codex decides when to load them. An installed skill does not guarantee a visual response.
 
 <details>
 <summary>Claude Code CLI</summary>
@@ -152,6 +158,8 @@ claude plugin marketplace add https://github.com/Yamy-AI/yamy-agent-plugin.git
 claude plugin install yamy@yamy
 claude plugin list
 ```
+
+Start a new Claude Code session and confirm the plugin and its three dining skills are available. Claude decides when to load a skill. The Claude chat custom connector above connects the menu service separately. Pasting its URL does not install these files.
 
 </details>
 

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "yamy",
-  "version": "0.2.3",
-  "description": "Connect your agent to Yamy’s read-only restaurant menu service.",
+  "version": "0.3.0",
+  "description": "Explore a chosen restaurant’s menu with Yamy’s read-only tools and dining skills.",
   "author": {
     "name": "Yamy AI"
   },
